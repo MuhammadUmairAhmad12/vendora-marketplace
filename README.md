@@ -6,10 +6,9 @@ Multi-vendor marketplace (MERN + MongoDB Atlas) for Advanced Database Systems.
 2. `npm run seed`  (demo data + 45 historical orders for charts)
 3. `npm run dev`   (client http://localhost:5173, API http://localhost:5000)
 
-## Demo logins (after seed)
-- Admin: admin@vendora.com / Admin@123
-- Seller: seller1@vendora.com (also seller2, seller3) / Password@123
-- Customer: customer1@vendora.com (also customer2, customer3) / Password@123
+## Demo data
+Run `npm run seed` to create demo data for local testing.
+Login credentials for the demo accounts are printed in the terminal after seeding.
 
 ## ADBMS scripts (server folder)
 - `npm run validators` : MongoDB collection-level $jsonSchema validation (collMod)
