@@ -1,0 +1,19 @@
+@import "tailwindcss";
+@theme {
+  --color-brand: #f97316;
+  --color-brand-dark: #ea580c;
+  --color-charcoal: #1f2937;
+}
+@layer base {
+  body { margin: 0; font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--color-charcoal); background: #f9fafb; }
+  button { cursor: pointer; }
+  button:disabled { opacity: 0.5; cursor: not-allowed; }
+}
+@layer components {
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-lg bg-brand px-4 py-2 text-sm font-medium text-white transition hover:bg-brand-dark; }
+  .btn-dark { @apply inline-flex items-center justify-center gap-2 rounded-lg bg-charcoal px-4 py-2 text-sm font-medium text-white hover:bg-black; }
+  .btn-outline { @apply inline-flex items-center justify-center gap-2 rounded-lg border border-gray-300 bg-white px-3 py-1.5 text-sm font-medium text-charcoal hover:bg-gray-50; }
+  .btn-danger { @apply inline-flex items-center justify-center gap-2 rounded-lg bg-red-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-red-700; }
+  .input { @apply mt-1 w-full rounded-lg border border-gray-300 bg-white px-3 py-2 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-orange-100; }
+  .card { @apply rounded-xl border border-gray-200 bg-white p-4 shadow-sm; }
+}

@@ -1,0 +1,15 @@
+VENDORA - How to run (VS Code)
+
+1. Install Node.js LTS from nodejs.org (if not installed).
+2. Open this VENDORA folder in VS Code (File > Open Folder).
+3. Open server/.env and replace MONGO_URI with your MongoDB Atlas connection string.
+4. Open Terminal in VS Code and run:
+     npm run install:all
+     npm run seed
+     npm run dev
+5. Open http://localhost:5173
+
+Logins after seeding:
+  Admin    admin@vendora.com / Admin@123
+  Seller   seller1@vendora.com / Password@123
+  Customer customer1@vendora.com / Password@123
